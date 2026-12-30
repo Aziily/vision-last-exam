@@ -4,7 +4,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 [task]
 name = "vle/phys-ball-turn-001"
 version = "0.1.0"
-description = "Locate ball reversals on the longitudinal axis using monocular frames."
+description = "Estimate a longitudinal reversal with held-out apparatus timing references."
 keywords = ["vle", "phys", "D01", "silent-video"]
 
 [metadata]
@@ -20,7 +20,7 @@ audio_removed = true
 video_resolution = "640x520"
 video_fps = 24
 video_duration_sec = 17
-reward_rule = "Binary, all four frame indices within three frames inclusive"
+reward_rule = "Each absolute frame error must be at most three."
 
 [agent]
 timeout_sec = 7200

@@ -1,245 +1,175 @@
 {
-  "method": "GPT-6.3 Astra and Gemini 4 Neon via Magpie. Fresh requests, high reasoning requested. An offline Docker Python harness provided sampled contact sheets and up to three model-written code inspections of the task assets. Only inference was online, web_search=0. The host extracted the final JSON object. The main evaluation used only the instruction and workspace media. Timed-out calls were retried. Counts are per trial, not per API request. No reference or verification feedback was provided. A model may stop before using all inspections. See authoring/evaluation.json for per-position misses, tool errors and validity. Control suffix 0 is Astra and 1 is Neon. Untagged controls used Astra. Public video exception requested because the distant thrower is part of the recorded trajectory. Face-policy review is pending.",
+  "protocol": "Three fresh trials per model via Magpie. Inference was online with web_search=0. A read-only network-disabled Docker environment supplied sampled frames and up to two model-written Python inspections of the actual assets. Only the solver instructions, media and inspection outputs were available. The host extracted the final JSON. Control runs used direct guesses without code. Invalid control output is not evidence of a substantive error.",
   "trials": [
     {
-      "task": "phys-ball-turn-001",
-      "model": "astra",
-      "trial": 1,
-      "route": [
-        "devcloud/codex/gpt-6.3-astra"
-      ],
-      "calls": 2,
-      "tools": 1,
-      "issues": [],
-      "prediction": [
-        47,
-        64,
-        30,
-        58
-      ],
-      "key": "frames",
-      "correct": 3,
-      "total": 4,
-      "miss": [
-        3
-      ],
-      "score": 0,
+      "id": "1-astra-1",
       "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "reward": 1,
+      "correct": 4,
+      "total": 4,
+      "prediction": [
+        43,
+        60,
+        27,
+        54
+      ],
+      "errors": [
+        -2,
+        -1,
+        2,
+        -1
+      ],
+      "inspections": 1,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "model": "astra",
-      "trial": 2,
-      "route": [
-        "devcloud/codex/gpt-6.3-astra"
-      ],
-      "calls": 2,
-      "tools": 1,
-      "issues": [],
-      "prediction": [
-        47,
-        64,
-        30,
-        58
-      ],
-      "key": "frames",
-      "correct": 3,
-      "total": 4,
-      "miss": [
-        3
-      ],
-      "score": 0,
+      "id": "1-astra-2",
       "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "reward": 1,
+      "correct": 4,
+      "total": 4,
+      "prediction": [
+        43,
+        60,
+        27,
+        54
+      ],
+      "errors": [
+        -2,
+        -1,
+        2,
+        -1
+      ],
+      "inspections": 1,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "model": "astra",
-      "trial": 3,
-      "route": [
-        "devcloud/codex/gpt-6.3-astra"
-      ],
-      "calls": 2,
-      "tools": 1,
-      "issues": [],
-      "prediction": [
-        47,
-        64,
-        30,
-        58
-      ],
-      "key": "frames",
-      "correct": 3,
-      "total": 4,
-      "miss": [
-        3
-      ],
-      "score": 0,
+      "id": "1-astra-3",
       "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "reward": 1,
+      "correct": 4,
+      "total": 4,
+      "prediction": [
+        43,
+        61,
+        28,
+        55
+      ],
+      "errors": [
+        -2,
+        0,
+        3,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "model": "neon",
-      "trial": 1,
-      "route": [
-        "devcloud/agy-cli/gemini-4-neon"
-      ],
-      "calls": 4,
-      "tools": 3,
-      "issues": [],
-      "prediction": [
-        48,
-        64,
-        31,
-        58
-      ],
-      "key": "frames",
+      "id": "1-neon-1",
+      "valid": true,
+      "reward": 0,
       "correct": 3,
       "total": 4,
-      "miss": [
-        3
+      "prediction": [
+        45,
+        61,
+        29,
+        56
       ],
-      "score": 0,
-      "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "errors": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "inspections": 2,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "model": "neon",
-      "trial": 2,
-      "route": [
-        "devcloud/agy-cli/gemini-4-neon"
-      ],
-      "calls": 4,
-      "tools": 3,
-      "issues": [],
+      "id": "1-neon-2",
+      "valid": true,
+      "reward": 0,
+      "correct": 3,
+      "total": 4,
       "prediction": [
         46,
-        63,
-        30,
-        57
+        61,
+        29,
+        55
       ],
-      "key": "frames",
-      "correct": 3,
-      "total": 4,
-      "miss": [
-        3
+      "errors": [
+        1,
+        0,
+        4,
+        0
       ],
-      "score": 0,
-      "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "inspections": 2,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "model": "neon",
-      "trial": 3,
-      "route": [
-        "devcloud/agy-cli/gemini-4-neon"
-      ],
-      "calls": 4,
-      "tools": 3,
-      "issues": [],
-      "prediction": [
-        46,
-        64,
-        30,
-        58
-      ],
-      "key": "frames",
-      "correct": 3,
-      "total": 4,
-      "miss": [
-        3
-      ],
-      "score": 0,
+      "id": "1-neon-3",
       "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 3,
-        "total": 4
-      }
+      "reward": 1,
+      "correct": 4,
+      "total": 4,
+      "prediction": [
+        43,
+        60,
+        27,
+        54
+      ],
+      "errors": [
+        -2,
+        -1,
+        2,
+        -1
+      ],
+      "inspections": 2,
+      "tool_warnings": []
     }
   ],
   "controls": [
     {
-      "task": "phys-ball-turn-001",
-      "control": "meta",
+      "id": "0-meta-0.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 1,
+      "total": 4,
       "prediction": [
         45,
         45,
         45,
         45
       ],
-      "key": "frames",
-      "correct": 1,
-      "total": 4,
-      "miss": [
-        2,
-        3,
-        4
+      "errors": [
+        0,
+        -16,
+        20,
+        -10
       ],
-      "score": 0,
-      "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 1,
-        "total": 4
-      }
+      "inspections": 0,
+      "tool_warnings": []
     },
     {
-      "task": "phys-ball-turn-001",
-      "control": "prompt",
+      "id": "0-prompt-0.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 1,
+      "total": 4,
       "prediction": [
         45,
         45,
         45,
         45
       ],
-      "key": "frames",
-      "correct": 1,
-      "total": 4,
-      "miss": [
-        2,
-        3,
-        4
+      "errors": [
+        0,
+        -16,
+        20,
+        -10
       ],
-      "score": 0,
-      "valid": true,
-      "verifier": {
-        "valid": true,
-        "reward": 0,
-        "correct": 1,
-        "total": 4
-      }
+      "inspections": 0,
+      "tool_warnings": []
     }
   ]
 }
