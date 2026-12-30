@@ -1,0 +1,5 @@
+A demonstrator actuates a simulated 24-wire instrument in /workspace/input.mp4. Use /workspace/map.jpg to identify the wires. Recover the sound assigned to each wire that is released at least once anywhere in the entire video. Two wires can ring together. Count a wire only if its release produces sound. A passing finger and residual ringing do not count as new releases.
+
+Use fixed do in twelve-tone equal temperament with A4 = 440 Hz. All played fundamentals are natural notes. Encode C D E F G A B as 1 2 3 4 5 6 7, ignoring octave. Encode a never-played wire as 0. Estimate the wire mode from the first 5–70 ms after an isolated attack. A shared body resonance can dominate later. Each sounding wire has at least one isolated attack. Wire positions do not imply pitch order. The cut near the end continues on the same instrument.
+
+Write /workspace/answer.json with exactly one property named "keys" containing 24 integers in order L1 through L5, R1 through R5, then F1 through F14, each row from the viewer's left to right. All 24 entries must match. Activity and the front row are diagnostic only.

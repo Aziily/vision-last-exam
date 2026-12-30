@@ -1,0 +1,405 @@
+{
+  "version": "MusicAnything/1",
+  "title": "Offset study · 317041",
+  "focus": "staple",
+  "selected": "staple",
+  "duration": 11.1,
+  "rack": {
+    "staple": {
+      "mode": "flick",
+      "values": [
+        2.8218583539179485,
+        9.38399172000602,
+        9.33656052198557,
+        6.257582140300187,
+        6.930997950067064,
+        14.957634552307642,
+        3.8812356020028917,
+        3.3502746421829532,
+        1.467267200122558,
+        2.843325066028515,
+        9.796344565471099,
+        5.2112604830753435,
+        6.545048778428544,
+        9.4411193477626,
+        14.36402685385688,
+        12.184232933232467,
+        10.98487487524977,
+        10.474224728194095,
+        5.164331806855512,
+        10.793174611458934,
+        8.128682447984527,
+        1.550262311361002,
+        5.708954124006568,
+        9.303960016661247
+      ],
+      "color": 0.54,
+      "sustain": 0.52,
+      "room": 0.08,
+      "lift": 0,
+      "effort": 1
+    },
+    "glass": {
+      "mode": "strike",
+      "values": [
+        326.59999999999997,
+        301.75,
+        287.55,
+        262.7,
+        230.75,
+        209.45,
+        149.1,
+        195.25
+      ],
+      "color": 0.54,
+      "sustain": 0.52,
+      "room": 0.14,
+      "lift": 0,
+      "effort": 1
+    },
+    "bottle": {
+      "mode": "blow",
+      "values": [
+        46.34075202801793,
+        88.35554776311167,
+        121.70271323717,
+        135.70011168211124,
+        159.28011852216787,
+        177.99558235382943,
+        192.85005584105562,
+        199.0851880070045
+      ],
+      "color": 0.54,
+      "sustain": 0.52,
+      "room": 0.14,
+      "lift": 0,
+      "effort": 1
+    },
+    "pipe": {
+      "mode": "open",
+      "values": [
+        63.151697825460026,
+        55.9999235646252,
+        49.62841704321839,
+        46.70828637658426,
+        41.35050938296761,
+        36.57727272727273,
+        32.32480230933368,
+        30.375848912730014
+      ],
+      "color": 0.54,
+      "sustain": 0.52,
+      "room": 0.14,
+      "lift": 0,
+      "effort": 1
+    },
+    "ruler": {
+      "mode": "pluck",
+      "values": [
+        49.93270606232795,
+        47.13019861491683,
+        44.484983824206324,
+        43.218582686917934,
+        40.7929100286916,
+        38.503379915617444,
+        36.34235125377554,
+        35.307755059666725
+      ],
+      "color": 0.54,
+      "sustain": 0.52,
+      "room": 0.14,
+      "lift": 0,
+      "effort": 1
+    }
+  },
+  "actions": [
+    {
+      "at": 0.21,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 23,
+      "strength": 0.8502
+    },
+    {
+      "at": 0.4822,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 1,
+      "strength": 0.9539
+    },
+    {
+      "at": 0.77,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 10,
+      "strength": 0.96
+    },
+    {
+      "at": 1.04567,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 4,
+      "strength": 0.5348
+    },
+    {
+      "at": 1.33,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 7,
+      "strength": 0.6701
+    },
+    {
+      "at": 1.33,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 18,
+      "strength": 0.8628
+    },
+    {
+      "at": 1.89,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 19,
+      "strength": 0.7259
+    },
+    {
+      "at": 2.14617,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 3,
+      "strength": 0.7926
+    },
+    {
+      "at": 2.45,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 11,
+      "strength": 0.8238
+    },
+    {
+      "at": 2.72951,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 17,
+      "strength": 0.5529
+    },
+    {
+      "at": 3.01,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 20,
+      "strength": 0.8118
+    },
+    {
+      "at": 3.2631,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 6,
+      "strength": 0.6878
+    },
+    {
+      "at": 3.57,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 9,
+      "strength": 0.6485
+    },
+    {
+      "at": 3.57,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 15,
+      "strength": 0.6545
+    },
+    {
+      "at": 4.13,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 22,
+      "strength": 0.5608
+    },
+    {
+      "at": 4.3964,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 14,
+      "strength": 0.6124
+    },
+    {
+      "at": 4.69,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 13,
+      "strength": 0.9429
+    },
+    {
+      "at": 4.93403,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 0,
+      "strength": 0.7351
+    },
+    {
+      "at": 5.71,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 10,
+      "strength": 0.9508
+    },
+    {
+      "at": 5.95146,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 6,
+      "strength": 0.8973
+    },
+    {
+      "at": 6.27,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 20,
+      "strength": 0.741
+    },
+    {
+      "at": 6.53497,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 0,
+      "strength": 0.9637
+    },
+    {
+      "at": 6.83,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 19,
+      "strength": 0.9622
+    },
+    {
+      "at": 6.83,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 15,
+      "strength": 0.7854
+    },
+    {
+      "at": 7.39,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 13,
+      "strength": 0.9224
+    },
+    {
+      "at": 7.67677,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 17,
+      "strength": 0.9355
+    },
+    {
+      "at": 7.95,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 23,
+      "strength": 0.5753
+    },
+    {
+      "at": 8.19589,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 4,
+      "strength": 0.9149
+    },
+    {
+      "at": 8.51,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 11,
+      "strength": 0.5302
+    },
+    {
+      "at": 8.77751,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 1,
+      "strength": 0.849
+    },
+    {
+      "at": 9.07,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 22,
+      "strength": 0.6493
+    },
+    {
+      "at": 9.07,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 14,
+      "strength": 0.593
+    },
+    {
+      "at": 9.63,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 9,
+      "strength": 0.8038
+    },
+    {
+      "at": 9.8836,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 3,
+      "strength": 0.7151
+    },
+    {
+      "at": 10.19,
+      "hold": 0.078,
+      "hand": 0,
+      "kind": "staple",
+      "slot": 7,
+      "strength": 0.8557
+    },
+    {
+      "at": 10.45104,
+      "hold": 0.078,
+      "hand": 1,
+      "kind": "staple",
+      "slot": 18,
+      "strength": 0.8911
+    }
+  ]
+}
