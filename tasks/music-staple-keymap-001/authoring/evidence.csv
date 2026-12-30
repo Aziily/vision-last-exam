@@ -1,0 +1,25 @@
+wire,provisional_degree_or_zero,attack_seconds,peak_hz,note
+F1,5,14.7365,1648,candidate
+F2,0,,,no isolated event
+F3,3,8.0118,1387,human revision
+F4,2,8.2263 7.8721,1228 1227,candidate
+F5,1,6.146 8.7302 0.9079,1077 1076 1077,candidate
+F6,0,,,occlusion unresolved
+F7,6,55.1197 9.0095 1.2671,904 903 905,candidate
+F8,5,71.7868 73.3683 80.8163,790 790 791,candidate
+F9,4,50.3057 50.9741 70.829,709 709 710,candidate
+F10,3,28.9741 45.6113 65.9401,673 672 672,candidate
+F11,2,38.9465 68.1102 20.9424,599 599 600,candidate
+F12,1,81.41 31.683 56.327,525 526 527,candidate
+F13,7,16.8667 21.7955 76.9451,497 498 497,candidate
+F14,6,33.2095 34.6612 35.8535,452 452 452,candidate
+L1,0,,,no isolated event
+L2,0,,,no isolated event
+L3,0,,,occlusion unresolved
+L4,5,66.6136 46.2898 60.4127,854 853 853,human revision
+L5,4,10.7855,748,human revision
+R1,5,73.059 34.317 35.0154,397 397 397,candidate
+R2,0,,,no isolated event
+R3,0,,,no isolated event
+R4,0,,,no isolated event
+R5,0,,,no isolated event

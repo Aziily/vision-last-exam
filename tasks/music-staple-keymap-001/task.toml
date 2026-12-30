@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/music-staple-keymap-001"
+version = "0.1.0"
+description = "Bind audible attacks to physical wires on a handmade staple keyboard and recover its octave-independent degree map."
+keywords = ["vle","music","D09","audio-visual","wire","pitch-binding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "bilibili"
+source_id = "BV1241vz6EE3"
+source_license = "Bilibili-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "1040x400"
+video_fps = 30
+video_duration_sec = 83.383
+reward_rule = "Binary exact match on 24 integers. Activity mask and front-row agreement are cumulative diagnostics only."
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
