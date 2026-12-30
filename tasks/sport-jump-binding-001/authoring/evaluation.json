@@ -195,5 +195,359 @@
       "inspections": 0,
       "tool_warnings": []
     }
-  ]
+  ],
+  "sensitivity": {
+    "protocol": "Same clips. Keys: jitter pixels / threshold / minimum row count. Each list uses the four half-open windows in order. Temporal results cover all offsets, full span, original threshold 50 and count 4. No retuning.",
+    "data": {
+      "windows": [
+        [
+          0,
+          90
+        ],
+        [
+          30,
+          75
+        ],
+        [
+          36,
+          78
+        ],
+        [
+          45,
+          75
+        ]
+      ],
+      "by_shift": {
+        "0": 59,
+        "1": 55,
+        "2": 54
+      },
+      "predictions": {
+        "0/30/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/30/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/30/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "CEB"
+        ],
+        "0/40/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/40/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/40/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/50/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/50/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/50/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/60/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/60/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/60/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/70/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/70/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "0/70/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/30/2": [
+          "DCE",
+          "DCB",
+          "DCB",
+          "DAE"
+        ],
+        "1/30/4": [
+          "DCE",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/30/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/40/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/40/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/40/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/50/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/50/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/50/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/60/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/60/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/60/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/70/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/70/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "1/70/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/30/2": [
+          "DCE",
+          "DCB",
+          "DCB",
+          "DAE"
+        ],
+        "2/30/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/30/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "CEB"
+        ],
+        "2/40/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "CEB"
+        ],
+        "2/40/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/40/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/50/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/50/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/50/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/60/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/60/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/60/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/70/2": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/70/4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "2/70/8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ]
+      },
+      "temporal": {
+        "2": [
+          "DEB",
+          "DEB"
+        ],
+        "3": [
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "4": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "5": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEB"
+        ],
+        "6": [
+          "DEB",
+          "DBE",
+          "DEB",
+          "DEB",
+          "DEB",
+          "DEC"
+        ],
+        "8": [
+          "DEB",
+          "DEB",
+          "DEB",
+          "DBE",
+          "DEB",
+          "DEC",
+          "DEC",
+          "DEC"
+        ],
+        "10": [
+          "DEB",
+          "DEB",
+          "DEC",
+          "DEC",
+          "CED",
+          "CED",
+          "DEB",
+          "DBE",
+          "DEB",
+          "DEB"
+        ]
+      }
+    }
+  }
 }
