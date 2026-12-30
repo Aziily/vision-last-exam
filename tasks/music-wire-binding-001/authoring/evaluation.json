@@ -18,7 +18,8 @@
     "3-neon-3 1 5487 104",
     "ERR 3-neon-1 2 TimeoutError timed out",
     "ERR 3-neon-2 2 TimeoutError timed out",
-    "ERR 3-neon-3 2 TimeoutError timed out"
+    "ERR 3-neon-3 2 TimeoutError timed out",
+    "3-neon-1 2 82 440"
   ],
   "protocol": "GPT-6.3 Astra and Gemini 4 Neon, three fresh runs each via Magpie. Online inference, web_search=0. The models saw only the task, map, frame samples, and up to two Python inspections in read-only Docker without networking. The host extracted the JSON. Scores are per position and binary exact match. Timeout limit 160 s per request. Timed-out calls are unscored, not incorrect. See request_log below for retries.",
   "trials": [
@@ -129,8 +130,38 @@
     },
     {
       "name": "3-neon-1",
-      "status": "final inference timeout after two Python inspections; unscored",
-      "reward": null
+      "valid": true,
+      "reward": 0,
+      "correct": 20,
+      "total": 24,
+      "activity": 20,
+      "front": 12,
+      "prediction": [
+        2,
+        4,
+        0,
+        1,
+        5,
+        7,
+        0,
+        4,
+        2,
+        7,
+        6,
+        0,
+        1,
+        4,
+        7,
+        0,
+        6,
+        5,
+        0,
+        3,
+        0,
+        2,
+        6,
+        7
+      ]
     },
     {
       "name": "3-neon-2",
