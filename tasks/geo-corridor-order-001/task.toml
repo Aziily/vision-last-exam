@@ -4,7 +4,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 [task]
 name = "vle/geo-corridor-order-001"
 version = "0.1.0"
-description = "Place reversed corridor passages between successive landmarks."
+description = "Reconstruct a single garden walk in reverse from discontinuous views."
 keywords = ["vle", "geo", "D05", "silent-video"]
 
 [metadata]
@@ -19,8 +19,8 @@ face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "720x400"
 video_fps = 20
-video_duration_sec = 39
-reward_rule = "Binary, exact ordered permutation"
+video_duration_sec = 67.5
+reward_rule = "Exact permutation in decreasing recording time"
 
 [agent]
 timeout_sec = 7200

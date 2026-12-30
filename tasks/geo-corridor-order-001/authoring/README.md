@@ -1,7 +1,7 @@
-# Source alignment and grading
+# Reconstructing the reverse walk
 
-Use one continuous recording to define time order. The target direction is decreasing recording time. The seven unnumbered-in-source guide frames were sampled at source seconds 940, 928, 895, 886, 877, 868 and 859 and numbered in this direction. Each disjoint excerpt lies strictly between consecutive guide times and plays forward. The E excerpt runs from second 878 to just before 884. It includes the approaching sign and is bounded by the partition and ring-handled doorway. No equivalence between paths of different visitors is assumed.
+The source is one continuous walk beginning at source second 858 in the working excerpt, sampled at 20 fps. The 15 selected 80-frame windows are disjoint. Each input block starts with 10 slate frames. Scene frames of block j are 90j+10 through 90j+89 inclusive (zero-based). Match the travel through the narrowing lantern corridor, wall signs, open gate, red railing, ring-handled partition and exhibition panels. Use camera rotation at the gate to distinguish the two directions of the same door. The first and last clips come from the lantern corridor and display panels respectively. No guide image is supplied.
 
-The temporal key is objective. Frame continuity may make the redesigned version easy. Review third-party media permissions and difficulty before release.
+The solution sorts the source windows by decreasing start time. The closest starts differ by 100 frames, leaving at least 20 omitted frames. The order remains identical if each time boundary is perturbed independently by up to 9 frames. This proves the chronological key is unique, not that any arbitrary crop can be uniquely localized by a human. There is no partial credit. The near-static exhibit views and gate turn are the most ambiguous visual links.
 
-See evidence.csv for the exact input-to-reference mapping. Frame numbers start at zero. Image correlations compare downsampled frames before and after re-encoding and are only integrity checks.
+The original seven-anchor version was solved 6/6. We removed the explicit anchors and tested the complete longer chain. The signed-overlap control is a separate local experiment and does not supply any hints to the solver.
