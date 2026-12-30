@@ -1,0 +1,7 @@
+clip,source_start_sec,source_end_exclusive,first_frame,minimum_correlation_120_frames
+A,887,893,10,0.9991
+B,932,938,140,0.9989
+C,870,876,270,0.9991
+D,917,923,400,0.9994
+E,878,884,530,0.9995
+F,861,867,660,0.9995
