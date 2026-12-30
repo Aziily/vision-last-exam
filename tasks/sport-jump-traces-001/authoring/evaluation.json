@@ -1,0 +1,379 @@
+{
+  "method": "GPT-6.3 Astra and Gemini 4 Neon via Magpie. Fresh requests, high reasoning requested. An offline Docker Python harness provided sampled contact sheets and up to three model-written code inspections of the task assets. Only inference was online, web_search=0. The host extracted the final JSON object. The main evaluation used only the instruction and workspace media. Timed-out calls were retried. Counts are per trial, not per API request. No reference or verification feedback was provided. A model may stop before using all inspections. See authoring/evaluation.json for per-position misses, tool errors and validity. Control suffix 0 is Astra and 1 is Neon. Untagged controls used Astra.",
+  "trials": [
+    {
+      "task": "sport-jump-traces-001",
+      "model": "astra",
+      "trial": 1,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 3,
+      "tools": 2,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "model": "astra",
+      "trial": 2,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 2,
+      "tools": 1,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "model": "astra",
+      "trial": 3,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 2,
+      "tools": 1,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "model": "neon",
+      "trial": 1,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "model": "neon",
+      "trial": 2,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 3,
+      "tools": 2,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "model": "neon",
+      "trial": 3,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 3,
+      "tools": 2,
+      "issues": [],
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    }
+  ],
+  "controls": [
+    {
+      "task": "sport-jump-traces-001",
+      "control": "meta",
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "prompt",
+      "prediction": [
+        "right_hand",
+        "pelvis",
+        "right_knee",
+        "right_foot"
+      ],
+      "key": "landmarks",
+      "correct": 0,
+      "total": 4,
+      "miss": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 0,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "prompt2-0",
+      "prediction": [
+        "right_hand",
+        "pelvis",
+        "right_knee",
+        "right_foot"
+      ],
+      "key": "landmarks",
+      "correct": 0,
+      "total": 4,
+      "miss": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 0,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "prompt2-1",
+      "prediction": [
+        "right_hand",
+        "pelvis",
+        "right_knee",
+        "right_foot"
+      ],
+      "key": "landmarks",
+      "correct": 0,
+      "total": 4,
+      "miss": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 0,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "prompt3-0",
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "pelvis",
+        "right_foot"
+      ],
+      "key": "landmarks",
+      "correct": 2,
+      "total": 4,
+      "miss": [
+        3,
+        4
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 2,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "prompt3-1",
+      "prediction": [
+        "pelvis",
+        "right_hand",
+        "right_knee",
+        "right_foot"
+      ],
+      "key": "landmarks",
+      "correct": 1,
+      "total": 4,
+      "miss": [
+        1,
+        3,
+        4
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "trace-0",
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    },
+    {
+      "task": "sport-jump-traces-001",
+      "control": "trace-1",
+      "prediction": [
+        "right_knee",
+        "right_hand",
+        "right_foot",
+        "pelvis"
+      ],
+      "key": "landmarks",
+      "correct": 4,
+      "total": 4,
+      "miss": [],
+      "score": 1,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 1,
+        "correct": 4,
+        "total": 4
+      }
+    }
+  ]
+}

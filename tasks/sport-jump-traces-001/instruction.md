@@ -1,0 +1,3 @@
+Match curves A through D in curves.png to body landmarks in input.mp4. The curves show vertical positions during the same trial, normalized independently. Higher on the page means higher in space. Use each of right_knee, right_hand, right_foot and pelvis exactly once. Right means the athlete’s own right.
+
+Write /workspace/answer.json as one UTF-8 JSON object with exactly one key "landmarks" containing an ordered array of 4 case-sensitive strings. Use each allowed label exactly once. All positions must be correct for reward 1. Otherwise reward is 0. Invalid JSON, duplicate or extra keys, missing files and files larger than 65536 bytes score 0. All inputs are in /workspace.

@@ -1,0 +1,5 @@
+curve,sensor,samples,plotted,correlation,loss_flags
+A,RightLeg,279,140,0.999995,14
+B,RightHand,279,140,1.0,2
+C,RightFoot,279,140,0.999993,7
+D,Hips,279,140,0.999996,3
