@@ -1,0 +1,5 @@
+label,record,vicon_row,RGB_index,trim,target,offset_ms,minimum_image_correlation
+A,181,116,55,10,45,2.322,0.9729
+B,131,179,84,23,61,-8.204,0.9728
+C,248,121,57,32,25,1.07,0.9742
+D,138,149,70,15,55,-7.141,0.9734
