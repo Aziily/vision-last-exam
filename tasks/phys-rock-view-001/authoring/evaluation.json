@@ -1,0 +1,294 @@
+{
+  "method": "GPT-6.3 Astra and Gemini 4 Neon via Magpie. Fresh requests, high reasoning requested. An offline Docker Python harness provided sampled contact sheets and up to three model-written code inspections of the task assets. Only inference was online, web_search=0. The host extracted the final JSON object. The main evaluation used only the instruction and workspace media. Timed-out calls were retried. All three Astra rock trials used resized evidence and a medium-effort final request after timeouts. Counts are per trial, not per API request. No reference or verification feedback was provided. A model may stop before using all inspections. See authoring/evaluation.json for per-position misses, tool errors and validity. Control suffix 0 is Astra and 1 is Neon. Untagged controls used Astra.",
+  "trials": [
+    {
+      "task": "phys-rock-view-001",
+      "model": "astra",
+      "trial": 1,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [],
+      "prediction": [
+        "A",
+        "D",
+        "C",
+        "F",
+        "E",
+        "B"
+      ],
+      "key": "side",
+      "correct": 2,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 2,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "model": "astra",
+      "trial": 2,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [],
+      "prediction": [
+        "A",
+        "D",
+        "C",
+        "F",
+        "E",
+        "B"
+      ],
+      "key": "side",
+      "correct": 2,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 2,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "model": "astra",
+      "trial": 3,
+      "route": [
+        "devcloud/codex/gpt-6.3-astra"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [
+        "run1.txt"
+      ],
+      "prediction": [
+        "F",
+        "A",
+        "B",
+        "E",
+        "D",
+        "C"
+      ],
+      "key": "side",
+      "correct": 0,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 0,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "model": "neon",
+      "trial": 1,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [
+        "run1.txt"
+      ],
+      "prediction": [
+        "C",
+        "E",
+        "B",
+        "F",
+        "A",
+        "D"
+      ],
+      "key": "side",
+      "correct": 2,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 2,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "model": "neon",
+      "trial": 2,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [],
+      "prediction": [
+        "A",
+        "B",
+        "D",
+        "C",
+        "E",
+        "F"
+      ],
+      "key": "side",
+      "correct": 1,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "model": "neon",
+      "trial": 3,
+      "route": [
+        "devcloud/agy-cli/gemini-4-neon"
+      ],
+      "calls": 4,
+      "tools": 3,
+      "issues": [
+        "run1.txt"
+      ],
+      "prediction": [
+        "A",
+        "B",
+        "D",
+        "C",
+        "E",
+        "F"
+      ],
+      "key": "side",
+      "correct": 1,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 6
+      }
+    }
+  ],
+  "controls": [
+    {
+      "task": "phys-rock-view-001",
+      "control": "meta",
+      "prediction": [
+        "D",
+        "A",
+        "F",
+        "C",
+        "B",
+        "E"
+      ],
+      "key": "side",
+      "correct": 0,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 0,
+        "total": 6
+      }
+    },
+    {
+      "task": "phys-rock-view-001",
+      "control": "prompt",
+      "prediction": [
+        "D",
+        "F",
+        "B",
+        "E",
+        "A",
+        "C"
+      ],
+      "key": "side",
+      "correct": 1,
+      "total": 6,
+      "miss": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "score": 0,
+      "valid": true,
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 6
+      }
+    }
+  ]
+}
