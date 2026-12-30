@@ -1,0 +1,199 @@
+{
+  "protocol": "Three fresh trials per model via Magpie. Inference was online with web_search=0. A read-only network-disabled Docker environment supplied sampled frames and up to two model-written Python inspections of the actual assets. Only the solver instructions, media and inspection outputs were available. The host extracted the final JSON. Control runs used direct guesses without code. Invalid control output is not evidence of a substantive error.",
+  "trials": [
+    {
+      "id": "2-astra-1",
+      "valid": true,
+      "reward": 0,
+      "correct": 2,
+      "total": 3,
+      "prediction": [
+        "C",
+        "E",
+        "B"
+      ],
+      "errors": [
+        1,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
+    },
+    {
+      "id": "2-astra-2",
+      "valid": true,
+      "reward": 1,
+      "correct": 3,
+      "total": 3,
+      "prediction": [
+        "D",
+        "E",
+        "B"
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
+    },
+    {
+      "id": "2-astra-3",
+      "valid": true,
+      "reward": 1,
+      "correct": 3,
+      "total": 3,
+      "prediction": [
+        "D",
+        "E",
+        "B"
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
+    },
+    {
+      "id": "2-neon-1",
+      "valid": true,
+      "reward": 1,
+      "correct": 3,
+      "total": 3,
+      "prediction": [
+        "D",
+        "E",
+        "B"
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
+    },
+    {
+      "id": "2-neon-2",
+      "valid": true,
+      "reward": 1,
+      "correct": 3,
+      "total": 3,
+      "prediction": [
+        "D",
+        "E",
+        "B"
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": [
+        "run0.txt"
+      ]
+    },
+    {
+      "id": "2-neon-3",
+      "valid": true,
+      "reward": 1,
+      "correct": 3,
+      "total": 3,
+      "prediction": [
+        "D",
+        "E",
+        "B"
+      ],
+      "errors": [
+        0,
+        0,
+        0
+      ],
+      "inspections": 2,
+      "tool_warnings": []
+    }
+  ],
+  "controls": [
+    {
+      "id": "1-meta-0.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 0,
+      "total": 3,
+      "prediction": [
+        "C",
+        "A",
+        "E"
+      ],
+      "errors": [
+        1,
+        1,
+        1
+      ],
+      "inspections": 0,
+      "tool_warnings": []
+    },
+    {
+      "id": "1-plot-0.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 2,
+      "total": 3,
+      "prediction": [
+        "D",
+        "A",
+        "B"
+      ],
+      "errors": [
+        0,
+        1,
+        0
+      ],
+      "inspections": 0,
+      "tool_warnings": []
+    },
+    {
+      "id": "1-plot-1.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 0,
+      "total": 3,
+      "prediction": [
+        "A",
+        "C",
+        "E"
+      ],
+      "errors": [
+        1,
+        1,
+        1
+      ],
+      "inspections": 0,
+      "tool_warnings": []
+    },
+    {
+      "id": "1-prompt-0.json",
+      "valid": true,
+      "reward": 0,
+      "correct": 0,
+      "total": 3,
+      "prediction": [
+        "C",
+        "A",
+        "E"
+      ],
+      "errors": [
+        1,
+        1,
+        1
+      ],
+      "inspections": 0,
+      "tool_warnings": []
+    }
+  ]
+}

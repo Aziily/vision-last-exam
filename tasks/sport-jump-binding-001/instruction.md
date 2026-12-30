@@ -1,0 +1,5 @@
+Match clips 1, 2 and 3 in input.mp4 to three different curves A through E in curves.png. Two curves are unused. The curves are vertical positions of the same landmark (the athlete's right foot) from five different depth-jump recordings. The coloured traces rise when the foot rises. Both axes are independently normalized per trial. The footage is cropped to show the lower body.
+
+Each clip has a 15-frame slate followed by 90 frames covering the recording from beginning to end. Compare the timing of the step off, the first ground contact, the rebound and the final landing. Camera projection changes with distance and the inertial signal may drift. Return three distinct uppercase letters A through E in video order.
+
+Write /workspace/answer.json as one UTF-8 JSON object containing exactly one field "matches", an ordered array of 3 entries. All entries must pass for reward 1. Otherwise reward is 0. Missing or invalid JSON, duplicate or extra fields, wrong types, and answers over 65536 bytes score 0. All inputs are in /workspace.
