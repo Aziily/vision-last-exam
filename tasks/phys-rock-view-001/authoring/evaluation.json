@@ -54,6 +54,83 @@
       ],
       "inspection_budget": 2
     },
+    "additional_xhigh": {
+      "prediction": [
+        "A",
+        "C",
+        "B",
+        "E",
+        "F",
+        "D"
+      ],
+      "match_by_top": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 6
+      },
+      "requests": [
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 4099,
+          "output_tokens": 217,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 6322,
+          "output_tokens": 402,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 12502,
+          "output_tokens": 552,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 15630,
+          "output_tokens": 1055,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 16131,
+          "output_tokens": 3575,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 32764,
+          "output_tokens": 17389,
+          "finish": "stop"
+        }
+      ],
+      "python_exit_codes": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "inspection_budget": 5,
+      "note": "Fourth inspection hit an OpenCV putText dtype error. Model continued in the same session."
+    },
     "original_video_control": {
       "prediction": [
         "E",
